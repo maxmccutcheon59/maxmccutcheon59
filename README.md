@@ -1,6 +1,6 @@
 # Max McCutcheon
 
-CS sophomore at James Madison University. Building tools for robot learning data, plus systems software and AI agent infrastructure.
+Founder of [Eidran](https://eidran.com), a superintelligence lab building self-improving general intelligence. CS sophomore at James Madison University.
 
 Looking for **Summer 2027** internships in software engineering, systems/infrastructure, storage, and AI/ML systems.
 
@@ -10,6 +10,7 @@ Looking for **Summer 2027** internships in software engineering, systems/infrast
 
 | Project | What it is |
 |---------|------------|
+| [research-agent](https://github.com/maxmccutcheon59/research-agent) | **Autonomous ML research agent** going after the modded-nanogpt speedrun record, in public. Every prediction is committed before its experiment runs; reproduced the best public result (PR #377) on 1×H100 |
 | [robolint](https://github.com/maxmccutcheon59/robolint) | **Quality checker for robot learning datasets** (LeRobot format): dropped frames, dead episodes, teleop glitches, merged recordings, broken metadata. Used to [audit 18 public datasets](https://github.com/maxmccutcheon59/robolint/blob/main/AUDIT.md) (4,218 episodes, 2.7M frames). [Space](https://huggingface.co/spaces/maxmccutcheon59/robolint) |
 | [spindle](https://github.com/maxmccutcheon59/spindle) | **LSM-tree key-value engine in Rust** — write-ahead log, SSTables, leveled compaction, MVCC snapshots. Crash-tested with `kill -9`; 50 tests, including a randomized model test. [Site](https://maxmccutcheon59.github.io/spindle/) |
 | [watchwire](https://github.com/maxmccutcheon59/watchwire) | Defensive CLI, GitHub Action, and pre-commit hook: secret scanning (JSON/SARIF), `/proc` hygiene, file-permission checks. 81 tests |
@@ -26,4 +27,4 @@ Looking for **Summer 2027** internships in software engineering, systems/infrast
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/max-mccutcheon-785399394/) · maxmccutcheon59@gmail.com
+[eidran.com](https://eidran.com) · [LinkedIn](https://www.linkedin.com/in/maxmccutcheon/) · [X](https://x.com/Max_McCutcheon1) · maxmccutcheon59@gmail.com
