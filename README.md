@@ -1,8 +1,6 @@
 # Max McCutcheon
 
-Founder of [Eidran](https://eidran.com), a superintelligence lab building self-improving general intelligence. CS sophomore at James Madison University.
-
-Looking for **Summer 2027** internships in software engineering, systems/infrastructure, storage, and AI/ML systems.
+Founder of [Eidran](https://eidran.com), a superintelligence lab building self-improving general intelligence. First product: **Eidran Code**, a coding agent that runs on your own model, trained on your codebase by our research agent. CS sophomore at James Madison University.
 
 **Tools:** Rust · Python · TypeScript · PyTorch · Linux · ROS 2
 
@@ -27,4 +25,4 @@ Looking for **Summer 2027** internships in software engineering, systems/infrast
 
 ## Contact
 
-[eidran.com](https://eidran.com) · [LinkedIn](https://www.linkedin.com/in/maxmccutcheon/) · [X](https://x.com/Max_McCutcheon1) · maxmccutcheon59@gmail.com
+[eidran.com](https://eidran.com) · [LinkedIn](https://www.linkedin.com/in/maxmccutcheon/) · [X](https://x.com/Max_McCutcheon1) · max@eidran.com
