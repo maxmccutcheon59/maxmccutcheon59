@@ -1,6 +1,6 @@
 # Max McCutcheon
 
-Founder of [Eidran](https://eidran.com), a superintelligence lab building self-improving general intelligence. First product: **Eidran Code**, a coding agent that runs on your own model, trained on your codebase by our research agent. CS sophomore at James Madison University.
+Founder of [Eidran](https://eidran.com), a frontier lab building self-improving superintelligence. First product: **Eidran Code**, a coding agent that runs on your own model, trained on your codebase by our research agent. CS sophomore at James Madison University.
 
 **Tools:** Rust · Python · TypeScript · PyTorch · Linux · ROS 2
 
