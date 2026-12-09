@@ -1,6 +1,6 @@
 # Max McCutcheon
 
-Founder of [Eidran](https://eidran.com), a frontier lab building self-improving superintelligence. First product: **Eidran Code**, a coding agent that runs on your own model, trained on your codebase by our research agent. CS sophomore at James Madison University.
+Founder of [Eidran](https://eidran.com): general intelligence for the physical world. We're starting with trustworthy robot training data: **robolint** finds the broken episodes that quietly make robot policies worse. CS + Math at James Madison University.
 
 **Tools:** Rust · Python · TypeScript · PyTorch · Linux · ROS 2
 
@@ -8,8 +8,8 @@ Founder of [Eidran](https://eidran.com), a frontier lab building self-improving 
 
 | Project | What it is |
 |---------|------------|
-| [research-agent](https://github.com/maxmccutcheon59/research-agent) | **Autonomous ML research agent** going after the modded-nanogpt speedrun record, in public. Every prediction is committed before its experiment runs; reproduced the best public result (PR #377) on 1×H100 |
-| [robolint](https://github.com/maxmccutcheon59/robolint) | **Quality checker for robot learning datasets** (LeRobot format): dropped frames, dead episodes, teleop glitches, merged recordings, broken metadata. Used to [audit 18 public datasets](https://github.com/maxmccutcheon59/robolint/blob/main/AUDIT.md) (4,218 episodes, 2.7M frames). [Space](https://huggingface.co/spaces/maxmccutcheon59/robolint) |
+| [robolint](https://github.com/maxmccutcheon59/robolint) | **Quality checker for robot learning datasets** (LeRobot format): dropped frames, dead episodes, teleop glitches, merged recordings, broken metadata. Used to audit 65 public datasets (15,346 episodes) — [audit report](https://github.com/maxmccutcheon59/robolint/blob/main/AUDIT.md). [Space](https://huggingface.co/spaces/maxmccutcheon59/robolint) |
+| [research-agent](https://github.com/maxmccutcheon59/research-agent) | Autonomous ML research agent: forms hypotheses, runs training experiments and commits every prediction before its run. Reproduced the best public modded-nanogpt result (PR #377) on 1×H100 |
 | [spindle](https://github.com/maxmccutcheon59/spindle) | **LSM-tree key-value engine in Rust** — write-ahead log, SSTables, leveled compaction, MVCC snapshots. Crash-tested with `kill -9`; 50 tests, including a randomized model test. [Site](https://maxmccutcheon59.github.io/spindle/) |
 | [watchwire](https://github.com/maxmccutcheon59/watchwire) | Defensive CLI, GitHub Action, and pre-commit hook: secret scanning (JSON/SARIF), `/proc` hygiene, file-permission checks. 81 tests |
 | [sandrail](https://github.com/maxmccutcheon59/sandrail) | Local-first eval harness and sandbox for AI agents — network denied by default, secret redaction. 56 tests. [Site](https://maxmccutcheon59.github.io/sandrail-site/) |
